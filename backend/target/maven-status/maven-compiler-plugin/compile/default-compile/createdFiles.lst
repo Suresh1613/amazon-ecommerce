@@ -1,0 +1,4 @@
+com/ecommerce/app/controller/ProductController.class
+com/ecommerce/app/EcommerceApplication.class
+com/ecommerce/app/model/Product.class
+com/ecommerce/app/repository/ProductRepository.class

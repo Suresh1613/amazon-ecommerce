@@ -1,0 +1,4 @@
+/var/lib/jenkins/workspace/amazon-ecommerce/backend/src/main/java/com/ecommerce/app/EcommerceApplication.java
+/var/lib/jenkins/workspace/amazon-ecommerce/backend/src/main/java/com/ecommerce/app/controller/ProductController.java
+/var/lib/jenkins/workspace/amazon-ecommerce/backend/src/main/java/com/ecommerce/app/model/Product.java
+/var/lib/jenkins/workspace/amazon-ecommerce/backend/src/main/java/com/ecommerce/app/repository/ProductRepository.java
